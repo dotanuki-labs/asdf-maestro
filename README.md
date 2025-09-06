@@ -1,12 +1,15 @@
+> [!WARNING]
+>
+> This project is no longer maintened. Check the official
+> [maestro documentation](https://docs.maestro.dev) for alternatives.
+
 # asdf-maestro
 
 [![CI](https://github.com/dotanuki-labs/asdf-maestro/actions/workflows/ci.yml/badge.svg)](https://github.com/dotanuki-labs/asdf-maestro/actions/workflows/ci.yml)
 [![Code Style](https://img.shields.io/badge/code%20style-%E2%9D%A4-FF4081.svg)](https://shellcheck.net/)
 [![License](https://img.shields.io/github/license/dotanuki-labs/asdf-maestro)](https://choosealicense.com/licenses/mit)
 
-
 A [maestro](https://github.com/mobile-dev-inc/maestro) plugin for [asdf](https://github.com/asdf-vm/asdf).
-
 
 ## Installing
 
@@ -45,4 +48,3 @@ You may also want to check the [official documentation](https://asdf-vm.com/) to
 ## License
 
 Copyright (c) 2023 - Dotanuki Labs - [The MIT license](https://choosealicense.com/licenses/mit/)
-
